@@ -1,0 +1,7 @@
+{"way": "yuyv-1080p", "frames": 121, "fps": 30.0, "received_median_ms": 32.2, "app_median_ms": 33.8, "app_p95_ms": 37.6, "cpu_percent_of_one_core": 17.7}
+{"way": "nv12-1080p", "frames": 121, "fps": 30.0, "received_median_ms": 32.4, "app_median_ms": 34.3, "app_p95_ms": 38.2, "cpu_percent_of_one_core": 21.2}
+{"way": "mjpg-1080p-cpu", "frames": 121, "fps": 30.0, "received_median_ms": 32.2, "app_median_ms": 36.5, "app_p95_ms": 40.4, "cpu_percent_of_one_core": 18.8}
+mjpg-1080p-gpu: no frame; (gerror=GLib.Error('Internal data stream error.', 'gst-stream-error-quark', 1), debug='../libs/gst/base/gstbasesrc.c(3187): gst_base_src_loop (): /GstPipeline:pipeline0/GstV4l2Src:cam:\nstreaming stopped, reason error (-5)')
+{"way": "mjpg-4k-cpu", "frames": 122, "fps": 30.0, "received_median_ms": 32.2, "app_median_ms": 47.6, "app_p95_ms": 51.7, "cpu_percent_of_one_core": 69.9}
+mjpg-4k-gpu: no frame; (gerror=GLib.Error('Internal data stream error.', 'gst-stream-error-quark', 1), debug='../libs/gst/base/gstbasesrc.c(3187): gst_base_src_loop (): /GstPipeline:pipeline0/GstV4l2Src:cam:\nstreaming stopped, reason error (-5)')
+{"way": "mjpg-1080p60-cpu", "frames": 241, "fps": 60.0, "received_median_ms": 16.1, "app_median_ms": 20.0, "app_p95_ms": 23.9, "cpu_percent_of_one_core": 36.3}

@@ -1,0 +1,10 @@
+{"way": "cpu-default", "width": 1920, "frames": 180, "fps": 30.0, "delay_median_ms": 7.6, "delay_p95_ms": 8.1, "decoder_median_ms": 1.1, "decoder_p95_ms": 1.4, "cpu_percent_of_one_core": 25.7}
+{"way": "gpu-default", "width": 1920, "frames": 180, "fps": 30.0, "delay_median_ms": 43.8, "delay_p95_ms": 44.1, "decoder_median_ms": 33.5, "decoder_p95_ms": 33.8, "cpu_percent_of_one_core": 21.9}
+{"way": "gpu-nodelay", "width": 1920, "frames": 181, "fps": 30.0, "delay_median_ms": 43.9, "delay_p95_ms": 44.4, "decoder_median_ms": 33.5, "decoder_p95_ms": 33.9, "cpu_percent_of_one_core": 21.7}
+{"way": "gpu-convert", "width": 1920, "frames": 180, "fps": 30.0, "delay_median_ms": 38.6, "delay_p95_ms": 39.0, "decoder_median_ms": 33.5, "decoder_p95_ms": 33.8, "cpu_percent_of_one_core": 6.2}
+{"way": "gpu-stay", "width": 1920, "frames": 180, "fps": 30.0, "delay_median_ms": null, "delay_p95_ms": null, "decoder_median_ms": 33.5, "decoder_p95_ms": 33.8, "cpu_percent_of_one_core": 2.5}
+{"way": "cpu-default", "width": 3840, "frames": 181, "fps": 30.0, "delay_median_ms": 30.8, "delay_p95_ms": 34.0, "decoder_median_ms": 3.5, "decoder_p95_ms": 4.3, "cpu_percent_of_one_core": 93.5}
+{"way": "gpu-default", "width": 3840, "frames": 181, "fps": 30.0, "delay_median_ms": 75.6, "delay_p95_ms": 79.3, "decoder_median_ms": 34.8, "decoder_p95_ms": 37.4, "cpu_percent_of_one_core": 81.2}
+{"way": "gpu-nodelay", "width": 3840, "frames": 180, "fps": 30.0, "delay_median_ms": 75.2, "delay_p95_ms": 79.2, "decoder_median_ms": 33.6, "decoder_p95_ms": 37.5, "cpu_percent_of_one_core": 81.2}
+{"way": "gpu-convert", "width": 3840, "frames": 181, "fps": 30.0, "delay_median_ms": 52.7, "delay_p95_ms": 55.1, "decoder_median_ms": 35.8, "decoder_p95_ms": 37.6, "cpu_percent_of_one_core": 17.1}
+{"way": "gpu-stay", "width": 3840, "frames": 181, "fps": 30.0, "delay_median_ms": null, "delay_p95_ms": null, "decoder_median_ms": 33.5, "decoder_p95_ms": 34.4, "cpu_percent_of_one_core": 4.7}

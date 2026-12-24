@@ -1,0 +1,13 @@
+x264 default  : encoder holds 41, decoder holds 17
+x264 default, decoder one frame at a time  : encoder holds 41, decoder holds 2
+x264 no B-frames, decoder one frame at a time  : encoder holds 41, decoder holds 0
+x264 zerolatency  : encoder holds 0, decoder holds 15
+x264 zerolatency, decoder one frame at a time  : encoder holds 0, decoder holds 0
+x264 zerolatency veryfast, decoder one frame at a time  : encoder holds 0, decoder holds 0
+x264 zerolatency  decoder threads 2: encoder holds 0, decoder holds 1
+x264 zerolatency  decoder threads 4: encoder holds 0, decoder holds 3
+x264 zerolatency  decoder threads 8: encoder holds 0, decoder holds 7
+x264 no B-frames, decoder one frame at a time {'rc-lookahead': '0'} : encoder holds 1, decoder holds 0
+x265 default, decoder one frame at a time  : encoder holds 30, decoder holds 2
+x265 zerolatency, decoder one frame at a time  : encoder holds 4, decoder holds 0
+x265 zerolatency, decoder one frame at a time {'x265-params': 'log-level=error:frame-threads=1'} : encoder holds 0, decoder holds 0

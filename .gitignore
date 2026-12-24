@@ -1,0 +1,8 @@
+.DS_Store
+__pycache__/
+.venv/
+# Datasets and model weights: link to them, never commit them
+data/
+*.pt
+*.zip
+*.mkv

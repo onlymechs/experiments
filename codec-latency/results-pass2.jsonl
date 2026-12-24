@@ -1,0 +1,9 @@
+{"name": "x265 zerolatency, decoder one frame at a time", "median_ms": 137.3, "p95_ms": 140.8, "max_ms": 157.8, "frames_still_inside": 4, "measured": 176, "psnr_y_db": 35.22, "mbps": 6.04, "worst_late_ms": 18.7}
+{"name": "x265 default, decoder one frame at a time", "median_ms": 1068.6, "p95_ms": 1073.2, "max_ms": 1091.1, "frames_still_inside": 32, "measured": 148, "psnr_y_db": 35.47, "mbps": 6.21, "worst_late_ms": 11.5}
+{"name": "x264 zerolatency veryfast, decoder one frame at a time", "median_ms": 10.2, "p95_ms": 13.8, "max_ms": 20.2, "frames_still_inside": 0, "measured": 180, "psnr_y_db": 34.2, "mbps": 6.16, "worst_late_ms": 5.2}
+{"name": "x264 zerolatency, decoder one frame at a time", "median_ms": 11.1, "p95_ms": 14.9, "max_ms": 18.6, "frames_still_inside": 0, "measured": 180, "psnr_y_db": 34.19, "mbps": 6.16, "worst_late_ms": 5.1}
+{"name": "x264 zerolatency", "median_ms": 507.8, "p95_ms": 509.6, "max_ms": 511.9, "frames_still_inside": 15, "measured": 165, "psnr_y_db": 34.2, "mbps": 6.16, "worst_late_ms": 5.0}
+{"name": "x264 no B-frames, decoder one frame at a time", "median_ms": 1378.4, "p95_ms": 1381.5, "max_ms": 1384.3, "frames_still_inside": 41, "measured": 139, "psnr_y_db": 34.41, "mbps": 6.22, "worst_late_ms": 5.0}
+{"name": "x264 default, decoder one frame at a time", "median_ms": 1444.0, "p95_ms": 1454.0, "max_ms": 1468.7, "frames_still_inside": 43, "measured": 137, "psnr_y_db": 34.53, "mbps": 6.18, "worst_late_ms": 6.6}
+{"name": "x264 default", "median_ms": 1942.4, "p95_ms": 1947.6, "max_ms": 1959.4, "frames_still_inside": 58, "measured": 122, "psnr_y_db": 34.58, "mbps": 6.18, "worst_late_ms": 5.1}
+{"name": "x265 zerolatency frame-threads=1, decoder one frame at a time", "median_ms": 22.2, "p95_ms": 25.6, "max_ms": 117.4, "frames_still_inside": 0, "measured": 180, "psnr_y_db": 35.22, "mbps": 6.05, "worst_late_ms": 85.8}
